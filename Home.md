@@ -9,6 +9,9 @@ This software is meant to find recommendations for game swaps for Gloucester Hoc
 1. Next, enter the game to swap and press enter (use the official GHA game number and remove spaces from the end if you cut/paste)
 ![image](https://github.com/user-attachments/assets/10273fcc-8012-4344-ad2a-f1be28d0a91e)
 1. The application will print recommendations to the screen and also generate a CSV file in the folder it was downloaded to with the recommended swaps. The file can be view with Excel or Google Sheets. The name of the file will be the GHA game id (e.g. HL15B236)
+1. The recommendations will look like <br>
+![image](https://github.com/user-attachments/assets/c63a4ef1-d860-4fe6-8c83-43516c183edd)
+
 
 
 
