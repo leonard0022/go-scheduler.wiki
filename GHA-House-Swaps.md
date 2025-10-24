@@ -1,6 +1,6 @@
 This software is meant to find recommendations for game swaps for Gloucester Hockey Association house league games. The software may not be perfect. If you find erroneous recommendations please email leonard.howley@outlook.com with the specific details.
 
-1. Download the latest release of the software and save it to your computer - [scheduler-2_1.exe](https://github.com/leonard0022/go-scheduler/releases/download/2.1/go-scheduler.exe).
+1. Download the latest release of the software and save it to your computer - [scheduler-2_2.exe](https://github.com/leonard0022/go-scheduler/releases/download/2.2/go-scheduler.exe).
 1. Open the folder you downloaded the software to.
 1. Double click the executable (i.e. go-scheduler.exe)
 1. The application will open in a new window, follow the instructions.
